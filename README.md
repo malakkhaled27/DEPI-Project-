@@ -1,0 +1,1 @@
+Configured FortiGate features including site-to-site IPsec VPN, firewall policies, and DHCP services. Set up secure tunnels, controlled traffic with optimized policies, and provided automatic IP addressing for internal clients. Verified connectivity, routing, and VPN stability through testing.
